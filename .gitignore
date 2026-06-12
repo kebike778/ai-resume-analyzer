@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+analysis_report.txt
+history.json
